@@ -39,7 +39,7 @@ FixMatch is an intelligent HR assistant that helps recruiters quickly evaluate h
 
 ```bash
 # Step 1: Clone the repository
-git clone <https://github.com/RehanAhmed994/fixmatch-hr-ai.git>
+git clone <https://github.com/FA23-MSSE-0035/FixMatch.git>
 
 # Step 2: Navigate to project directory
 cd fixmatch
@@ -136,5 +136,6 @@ fixmatch/
 | `ReleaseRoadmap.md` | 3-month, 1-year, 2-year evolution plan |
 
 ---
+
 
 
